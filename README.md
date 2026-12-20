@@ -1,3 +1,18 @@
+# App privacy and support
+
+Choose your app to see what information it uses and how to get help. Each policy applies only to the app named in it.
+
+| App | Privacy | Help |
+| --- | --- | --- |
+| BUS LAI LIAO | [Privacy policy](#bus-lai-liao-privacy-policy) | [Support](SUPPORT.md#bus-lai-liao) |
+| JamLah | [Privacy policy](JamLah/README.md) | [Support](JamLah/SUPPORT.md) |
+
+For questions about either app, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com) and include the app name.
+
+---
+
+## BUS LAI LIAO Privacy Policy
+
 Privacy Policy
 
 Effective date: 21-02-2026
