@@ -12,6 +12,12 @@ You can check crossing times without creating an account or providing a name, em
 
 JamLah requests traffic estimates, forecasts and exchange rates from its servers. The app also retrieves camera listings and images from [data.gov.sg](https://data.gov.sg/) and displays Google Maps. These requests share connection information, including your IP address and request time, with the services that receive them. A direction or simulated location you select in the app is a manual choice, not a GPS reading.
 
+### Google Maps and directions
+
+The Home screen loads Google Maps in embedded web views. Maps can load before you tap them. Google receives requests for the selected checkpoint routes and may process your IP address, device and browser information, cookies, approximate location and interactions with the map. JamLah’s route service may also request estimates from Google Maps for fixed checkpoint endpoints. These endpoints do not represent your device’s GPS position.
+
+Google handles this information as described in the [Google Privacy Policy](https://policies.google.com/privacy). See the [JamLah Terms of Use](TERMS.md), [Google Terms of Service](https://policies.google.com/terms) and [Google Maps Additional Terms](https://www.google.com/help/terms_maps/).
+
 ## 3. Notifications
 
 Notifications are optional. When you enable them, Apple Push Notification service and Firebase Cloud Messaging process device and app identifiers and registration tokens to deliver traffic alerts and announcements. Turning notifications off in JamLah asks Firebase to unsubscribe the app from announcements and delete its messaging token. You can also block alerts in iOS Settings.
