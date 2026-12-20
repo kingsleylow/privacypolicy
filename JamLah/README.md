@@ -26,6 +26,10 @@ Notifications are optional. When you enable them, Apple Push Notification servic
 
 JamLah uses Google Mobile Ads (AdMob). Google may process IP addresses, approximate location, device identifiers, ad interactions and diagnostic information to deliver and measure ads, prevent fraud and troubleshoot problems. Google Maps may receive map interactions and technical information. See [Google’s Privacy Policy](https://policies.google.com/privacy) and [Firebase privacy information](https://firebase.google.com/support/privacy). You can review app permissions in iOS Settings under Privacy & Security.
 
+From iOS build 8, JamLah checks Google’s consent status before requesting a banner. Where a consent form is required, you can review your choices in JamLah under **Settings → Ad privacy choices** when available. You can use the traffic features without agreeing to tracking.
+
+If you allow tracking, AdMob may use the advertising identifier to link activity across apps and websites for personalized advertising and measurement. If you decline the iOS prompt, JamLah requests non-personalized ads. Ads may still use limited information such as your IP address for approximate location, delivery and fraud prevention. Change your choice under **iOS Settings → Privacy & Security → Tracking**. Read [how Google uses information from partner apps](https://policies.google.com/technologies/partner-sites).
+
 ## 5. Storage and retention
 
 JamLah saves preferences such as language and appearance locally. Deleting the app removes its local settings. The traffic dashboard counts requests by hour and endpoint without storing IP addresses or device identifiers in those counts. Server and hosting logs may separately contain connection information for operations and troubleshooting. Retention varies by service. Deleting the app does not delete provider logs or support emails.
