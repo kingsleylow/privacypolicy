@@ -13,101 +13,36 @@ For questions about either app, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.c
 
 ## BUS LAI LIAO Privacy Policy
 
-Privacy Policy
+Updated 22 December 2026
 
-Effective date: 21-02-2026
+BUS LAI LIAO helps you find public transport in Singapore. You can search for stops and check arrivals without creating an account. This policy explains what happens when you use optional features and services.
 
-BUS LAI LIAO (“the App”) respects your privacy. This Privacy Policy explains how information is handled when you use the App.
+### Location and journey planning
 
-1. Information We Do Not Collect
+With your permission, the app uses your location to show nearby stops and stations, position you on the map and plan journeys. Precise location improves distance estimates and alerts. While an alighting reminder is active, the app can continue checking your position in the background, including when the screen is locked. You can stop the reminder in the app or change location access and precision in your device settings.
 
-BUS LAI LIAO does not directly collect, store, or sell personal data.
+You can decline location access and search for stops manually. Nearby results and location-based alerts may be limited or unavailable.
 
-We do not request or maintain:
+### Maps, routes and transport services
 
-Name
+The app requests transport information such as arrivals for the stop you select. Map providers receive requests for the area being viewed. To calculate a walking or driving route, the app may send waypoints, including precise start and destination coordinates, to [routing.openstreetmap.de](https://routing.openstreetmap.de/). These may include your current location when you use it as a starting point. Where address search is enabled, your query may be sent to OneMap through a search service.
 
-Email address
+Network requests can expose your IP address to the service providing the result. The providers process requests under their own privacy and retention policies. Public vehicle positions displayed in the app are separate from your device location.
 
-Phone number
+### Advertising and tracking
 
-Precise location
+Google AdMob provides banner ads. Google and its partners may process device identifiers, IP address, approximate location, ad views and interactions, app interactions, crash reports and performance diagnostics for advertising, measurement, analytics and fraud prevention. See [how Google uses information from apps](https://policies.google.com/technologies/partner-sites) and [Google’s privacy policy](https://policies.google.com/privacy).
 
-Payment information
+Starting with iOS version 1.1.0 build 50, the app checks Apple’s tracking permission before initializing ads. If you allow tracking, Google may use your device identifier across apps and websites to personalize and measure ads. Without permission, the app requests non-personalized ads. These ads may still process information for delivery, measurement and fraud prevention. You can change your choice in iOS Settings under Privacy & Security → Tracking. Your transport features remain available either way.
 
-Contacts
+### Preferences, reminders and purchases
 
-Photos or media
+Saved favourites and settings are stored on your device. The app may share selected favourites with its home screen widget. Notifications and Live Activities can show travel information on the lock screen. You can manage notification permissions in device settings. Voice announcements use text-to-speech and do not require recording your voice.
 
-2. Information Processed by the App
+The app store handles payments for the optional ad removal purchase. The app checks purchase status to enable or restore this feature. It does not receive your payment card details.
 
-The App processes limited information strictly required for functionality.
+### Retention and your choices
 
-a) Bus & Transport Data
+You can edit saved favourites, cancel reminders and withdraw permissions in device settings. Deleting the app removes its local app data. Store purchases, backups and information held by third parties are subject to the relevant provider’s retention and deletion rules. To ask about access, correction, deletion or consent, contact [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com). Please avoid including precise location or payment details in support messages.
 
-The App retrieves public transport information (such as bus arrival times and routes) from publicly available APIs.
-This data is not linked to your identity.
-
-b) Device Permissions (If Enabled by User)
-
-Depending on features you use, the App may request:
-
-Notifications
-Used only to deliver alerts or reminders you configure.
-
-Text-to-Speech / Audio
-Used to provide optional voice announcements within the App.
-
-No audio recordings are collected or transmitted.
-
-3. Advertising & Third-Party Services
-
-The App may use third-party services for functionality or monetization, including advertising providers such as Google AdMob.
-
-These services may automatically process certain information, which may include:
-
-Device identifiers
-
-IP address
-
-Approximate location
-
-Ad interaction data
-
-Diagnostics and performance data
-
-This information is handled solely by the respective third-party providers under their own privacy policies.
-
-BUS LAI LIAO does not directly access, control, or store this data.
-
-4. User Tracking
-
-BUS LAI LIAO does not perform independent cross-app or cross-website tracking.
-
-However, third-party services integrated into the App may process data for advertising, fraud prevention, analytics, or service improvement as governed by their own policies.
-
-Where required by platform rules, permission requests (such as Apple’s App Tracking Transparency prompt) will be presented to users.
-
-5. Data Storage
-
-BUS LAI LIAO does not maintain user accounts.
-
-Any preferences (such as saved stops or settings) are stored locally on your device and are not transmitted to our servers.
-
-6. Children’s Privacy
-
-The App does not knowingly collect personal information from children.
-
-7. Security
-
-Because we do not directly collect personal data, we do not maintain remote databases of sensitive user information.
-
-8. Changes to This Policy
-
-This Privacy Policy may be updated periodically. Updates will be reflected within the App or associated listing.
-
-9. Contact
-
-For questions regarding this Privacy Policy:
-
-Email: yeoufuh@gmail.com
+The app is not specifically directed at children under 13. We will publish updates to this policy here.
