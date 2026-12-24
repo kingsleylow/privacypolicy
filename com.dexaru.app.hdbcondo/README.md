@@ -1,8 +1,8 @@
-# HDB & Condo Prices privacy policy
+# HDB & Condo privacy policy
 
 Effective 24 December 2026
 
-This policy covers the HDB & Condo Prices iPhone app, including its HDB and private housing features. For privacy questions or requests, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com?subject=Housing%20app%20privacy).
+This policy covers the HDB & Condo iPhone app, including its HDB and private housing features. For privacy questions or requests, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com?subject=Housing%20app%20privacy).
 
 ## Searches and saved homes
 
