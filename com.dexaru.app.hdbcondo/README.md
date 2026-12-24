@@ -16,6 +16,8 @@ Apple Maps and OpenFreeMap provide map content. Requests for map data can reveal
 
 ## Advertising
 
+At startup, Google’s User Messaging Platform checks whether a privacy message is required. If the check fails, the app does not request a banner. Where Google provides a consent form, you can review your choices under **Profile → Ad privacy options**. Your choices do not affect access to housing records.
+
 The app requests non-personalized banners through Google AdMob. Non-personalized ads still involve data processing. Google’s advertising SDK may collect IP addresses, approximate location, device identifiers, ad views and interactions, usage and diagnostic information for ad delivery, measurement, analytics, service reliability and fraud prevention. See [Google’s privacy policy](https://policies.google.com/privacy) and [Google’s iOS SDK disclosures](https://developers.google.com/admob/ios/privacy/data-disclosure).
 
 ## Brochures and external services

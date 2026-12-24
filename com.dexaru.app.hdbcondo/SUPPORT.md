@@ -18,6 +18,14 @@ Yes. Search by address or move the map manually. To change location access, open
 
 Open the saved block or project and tap the filled bookmark. Saved homes are stored on your device.
 
+### Where do the housing figures come from?
+
+Open **Profile → Data sources & disclaimer** for links to HDB records on [data.gov.sg](https://data.gov.sg/) and the [URA Data Service](https://eservice.ura.gov.sg/maps/api/). The app calculates its own estimates and projections. They are not official valuations.
+
+### How do I change my ad choices?
+
+Where available, open **Profile → Ad privacy options** to review Google's consent settings. Housing data remains available even if the app cannot load a banner.
+
 ### Where can I confirm BTO details?
 
 Check the [HDB Flat Portal](https://homes.hdb.gov.sg/) for confirmed availability, application dates and eligibility. HDB & Condo is an independent app and is not affiliated with HDB or URA.
