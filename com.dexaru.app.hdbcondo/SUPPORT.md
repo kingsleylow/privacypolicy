@@ -1,6 +1,6 @@
-# HDB Price Tracking support
+# HDB & Condo Prices support
 
-For help with HDB flats, condos or other private homes in the app, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com?subject=HDB%20Price%20Tracking%20support). Include your iPhone model, iOS version, the screen you were using and what happened. For a data issue, include the public block or project name and the month shown. Leave out unit numbers and personal documents. Remove personal details from screenshots.
+For help with HDB flats, condos or other private homes in the app, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com?subject=HDB%20%26%20Condo%20Prices%20support). Include your iPhone model, iOS version, the screen you were using and what happened. For a data issue, include the public block or project name and the month shown. Leave out unit numbers and personal documents. Remove personal details from screenshots.
 
 ### How do I check sales and estimates?
 
@@ -12,7 +12,7 @@ The app needs comparable sales. Some records have no floor range. A dash means a
 
 ### Can I search without sharing my location?
 
-Yes. Search by address or move the map manually. To change location access, open Settings on your iPhone and go to Privacy & Security → Location Services → HDB Price Tracking.
+Yes. Search by address or move the map manually. To change location access, open Settings on your iPhone and go to Privacy & Security → Location Services → HDB & Condo Prices.
 
 ### How do I remove a saved home?
 
@@ -20,6 +20,6 @@ Open the saved block or project and tap the filled bookmark. Saved homes are sto
 
 ### Where can I confirm BTO details?
 
-Check the [HDB Flat Portal](https://homes.hdb.gov.sg/) for confirmed availability, application dates and eligibility. HDB Price Tracking is an independent app and is not affiliated with HDB or URA.
+Check the [HDB Flat Portal](https://homes.hdb.gov.sg/) for confirmed availability, application dates and eligibility. HDB & Condo Prices is an independent app and is not affiliated with HDB or URA.
 
 [Privacy policy](README.md)
