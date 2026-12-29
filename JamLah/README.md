@@ -1,6 +1,6 @@
 # JamLah Privacy Policy
 
-Effective 20 December 2026
+Updated 29 December 2026
 
 JamLah helps you compare traffic at the Woodlands Causeway and Tuas Second Link. This policy covers the iOS app and explains what happens when you check traffic, view a map or turn on alerts.
 
@@ -8,7 +8,17 @@ JamLah helps you compare traffic at the Woodlands Causeway and Tuas Second Link.
 
 You can check crossing times without creating an account or providing a name, email address, phone number or payment details. The checkpoint images come from public traffic cameras. Viewing them does not use your phone’s camera.
 
+### Optional crossing reports
+
+On the Map, **Record & share** starts location updates for one crossing without signing in. GPS recording starts within 3 km of either end of the Causeway or Second Link. Updates continue in the background and with the screen locked. Use **Cancel** or **Stop recording** to stop them. Tracking ends automatically at the opposite checkpoint, on leaving the area after recording starts or after six hours.
+
+The GPS trail, individual timestamps, distance and slow-traffic estimate stay in memory on your phone. Starting another trip or terminating the app clears them. At the start of recording, every minute and at the finish, JamLah sends the crossing, direction when known, crossing duration rounded to minutes, completion status and a fresh random code for this trip. The code lets the server update the same report. Reports omit names, email addresses, account and device IDs, coordinates and exact GPS timestamps.
+
+Unfinished reports expire after three minutes without updates. Completed reports expire after an hour. Only completed reports contribute to the median displayed by route and direction. When a single report is available the median equals that report. Stopping a trip prevents future updates. Network services can see your IP address and request times, and OpenFreeMap receives requests for the map areas you view.
+
 ## 2. Traffic, maps and exchange rates
+
+When JamLah opens or returns from the background, it contacts Cloudflare to estimate the country from your public IP address. Cloudflare receives your IP address and standard connection information. JamLah reads the country code to suggest a travel direction without requesting GPS access. It saves the selected direction on your device and discards the lookup response. You can change the direction on Home. Roaming and VPNs may affect the suggestion.
 
 JamLah requests traffic estimates, forecasts and exchange rates from its servers. The app also retrieves camera listings and images from [data.gov.sg](https://data.gov.sg/) and displays Google Maps. These requests share connection information, including your IP address and request time, with the services that receive them. A direction or simulated location you select in the app is a manual choice, not a GPS reading.
 
