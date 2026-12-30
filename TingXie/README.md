@@ -2,7 +2,7 @@
 
 Updated 31 December 2026 · Kingsley Low · iPhone, iPad and Android
 
-You can practise without an account or online ranking. We do not sell your data or send practice content to advertisers. We only show other players the ranking information described below. Ads, downloads and sharing have separate data flows.
+You can practise without an account or online ranking. We do not sell your data or send practice content to advertisers. The public leaderboard and in-app rankings show the information described below. Ads, downloads and sharing have separate data flows.
 
 ## Practice on your device
 
@@ -12,9 +12,9 @@ TingXie checks pen strokes locally. Strokes stay in memory during practice and r
 
 When ranking is offline, your nickname and school stay on your device. If you join online ranking, we receive your nickname, chosen school, a persistent random identifier for your app and summaries of eligible past and future library tests. Each summary includes a random test ID, word count and score. The app may retry failed submissions. We never upload handwriting, answers or custom lists for ranking.
 
-We use these identifiers to group your results and avoid counting a test twice. To prevent abuse, security providers may process app and device identifiers and information about whether the app or device has been modified. Network providers can see your IP address.
+We use these identifiers to group your results and avoid counting a test twice. We store profiles and score summaries in PostgreSQL on our server. Network providers can see your IP address.
 
-Other players can see your nickname, place, points, total words and best score. Anyone can choose a school and infer membership from its board. Results are pseudonymous, not anonymous. Use a made-up nickname without contact details. Children should ask a parent or guardian before joining or sharing.
+Anyone viewing the public leaderboard can see the top 50 places, points, word counts and best scores without nicknames or schools. Both in-app rankings show other players your nickname, selected school, place, points, total words and best score. Results are pseudonymous, not anonymous. Use a made-up nickname without contact details. Children should ask a parent or guardian before joining or sharing.
 
 ## Leaving and deletion
 
@@ -22,9 +22,9 @@ Ranking records are kept until deleted. Choose Settings → Delete ranking profi
 
 ## Google ads on iOS
 
-If you allow ads, TingXie requests non-personalized Google banners and occasional full-screen ads after practice, with child treatment and a G content rating. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
+By default, TingXie requests non-personalized Google banners and occasional full-screen ads after practice, with child treatment and a G content rating. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
 
-Turn off Allow Google ads in Settings to stop new ad requests. Practice remains available. This does not erase information already processed. Google explains retention and controls at https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites.
+Ads can appear without permission to track across apps and websites. If you turned ads off in a previous version, this version resumes Google banner requests but keeps full-screen ads off. Google explains retention and controls at https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites.
 
 ## Speech, exports and support
 
@@ -56,7 +56,7 @@ Scores and stroke hints are estimates and can be wrong. Rankings reflect partici
 
 我们使用这些标识符汇总成绩，避免重复计分。为防止滥用，安全服务商可能会处理应用和设备标识符，以及应用或设备是否被修改的信息。网络服务商可看到你的 IP 地址。
 
-其他玩家可看到昵称、名次、积分、总词数和最高分。任何人都可选择学校，并从校内榜推测所属学校。使用昵称并非完全匿名。请勿填写真实姓名或联系方式。儿童参加排名或分享前应先征得家长或监护人同意。
+任何人均可在公开排行榜上查看前 50 名的名次、积分、总词数和最高分，昵称和学校不会显示。应用内总榜和校内榜会向其他玩家显示你的昵称、所选学校、名次、积分、总词数和最高分。使用昵称并非完全匿名。请勿填写真实姓名或联系方式。儿童参加排名或分享前应先征得家长或监护人同意。
 
 ## 退出及删除
 
@@ -64,9 +64,9 @@ Scores and stroke hints are estimates and can be wrong. Rankings reflect partici
 
 ## iOS 上的 Google 广告
 
-允许后，应用会请求 Google 非个性化横幅广告，并偶尔在练习结束后显示全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
+应用默认请求 Google 非个性化横幅广告，并偶尔在练习结束后显示全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
 
-在设置中关闭“允许 Google 广告”即可停止新广告请求，仍可照常练习。关闭不会清除已处理的数据。有关保留期限和管理方式，请参阅 https://policies.google.com/privacy 和 https://policies.google.com/technologies/partner-sites 。
+即使未允许跨应用和网站跟踪，也可能显示广告。如果您在旧版本中关闭了广告，本版本会恢复请求 Google 横幅广告，全屏广告仍保持关闭。有关保留期限和管理方式，请参阅 https://policies.google.com/privacy 和 https://policies.google.com/technologies/partner-sites 。
 
 ## 语音、分享及支持
 
