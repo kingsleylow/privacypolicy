@@ -1,0 +1,81 @@
+# TingXie 听写 · Privacy Policy
+
+Updated 31 December 2026 · Kingsley Low · iPhone, iPad and Android
+
+You can practise without an account or online ranking. We do not sell your data or send practice content to advertisers. We only show other players the ranking information described below. Ads, downloads and sharing have separate data flows.
+
+## Practice on your device
+
+TingXie checks pen strokes locally. Strokes stay in memory during practice and review. Settings, custom words, test history, scores, the practice count and any saved profile remain on your device until removed. Delete the app and its data to clear local records. Device backups and shared copies may remain. Delete an online profile first.
+
+## Optional ranking
+
+In offline builds even your nickname and school stay local. Where online ranking is available, joining sends your nickname, selected school, a persistent random installation credential and eligible past and future library test summaries over HTTPS. Each summary contains a random attempt ID, word count and score. Failed submissions may be retried. We never upload handwriting, answers or custom lists for ranking.
+
+We use the credential’s hash to group results and prevent duplicates. Firebase App Check and Apple App Attest or Google Play Integrity process technical identifiers and integrity signals to prevent abuse. Network services see your IP address.
+
+Other players can see your nickname, place, points, total words and best score. Anyone can choose a school and infer membership from its board. Results are pseudonymous, not anonymous. Use a made-up nickname without contact details. Children should ask a parent or guardian before joining or sharing.
+
+## Leaving and deletion
+
+Ranking records are kept until deleted. Choose Settings → Delete ranking profile to stop syncing and remove the profile and attempts from the ranking database when connected. Retry if deletion fails. Local practice history stays and may sync again if you rejoin. Uninstalling alone does not delete online records. A secure key may survive uninstall. Contact us if you lose access or need help with a child’s data.
+
+## Google ads on iOS
+
+If you allow ads, TingXie requests non-personalized Google AdMob banners and occasional full-screen ads after practice, with child treatment and a G content rating. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
+
+Turn off Allow Google ads in Settings to stop new ad requests. Practice remains available. This does not erase information already processed. Google explains retention and controls at https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites.
+
+## Speech, exports and support
+
+The device speech engine may process spoken text online under its own policy. Downloading the optional Mandarin voice connects to Hugging Face and its file hosts, which receive network details such as your IP address. The downloaded model speaks locally. Remove it under Offline Mandarin voice.
+
+Sharing opens the system share sheet. The image can contain handwriting, answers and results. A temporary copy may remain on the device. Recipients and selected apps control their copies. Ask an adult before sharing and remove identifying details.
+
+Email yeoufuh@gmail.com for access, correction, deletion, consent withdrawal or to report an inappropriate nickname or ad. Include TingXie and only the details needed to locate the issue. Never send a child’s real name or credentials. We use messages to handle requests and keep them only as needed for follow-up or legal obligations. Service providers have their own retention terms.
+
+## Learning disclaimer
+
+Scores and stroke hints are estimates and can be wrong. Rankings reflect participating users and self-selected schools. They are not official assessments. TingXie is independent of Singapore’s Ministry of Education and schools. Directory data comes from MOE via data.gov.sg under the Singapore Open Data Licence.
+
+---
+
+# 听写 · 隐私政策
+
+更新于 2026 年 12 月 31 日 · Kingsley Low · iPhone、iPad 和安卓
+
+无需注册或参加网上排名即可练习。我们不出售数据，也不向广告商提供练习内容。其他玩家只能看到下述排名信息。广告、下载和主动分享涉及不同的数据处理方式。
+
+## 本机练习
+
+笔迹在本机比对，练习和查看结果时暂存于内存。设置、自定义词语、测验记录、分数、练习次数和已保存的资料会保留在设备上，直至删除。请先删除网上排名资料，再删除应用及其数据以清除本机记录。设备备份及已分享的副本可能仍会保留。
+
+## 自愿参加排名
+
+离线版本的昵称和学校也只保存在本机。若版本支持网上排名，加入后会通过 HTTPS 发送昵称、所选学校、持续使用的随机安装凭证，以及过去和今后符合条件的书库测验摘要。每份摘要仅含随机测验编号、练习词数和分数。发送失败后可能重试。排名不会上传笔迹、答案或自定义词表。
+
+我们用凭证的哈希值归集成绩并防止重复计分。Firebase App Check 与 Apple App Attest 或 Google Play Integrity 会处理技术标识符和完整性信号以防滥用。网络服务可看到你的 IP 地址。
+
+其他玩家可看到昵称、名次、积分、总词数和最高分。任何人都可选择学校，并从校内榜推测所属学校。使用昵称并非完全匿名。请勿填写真实姓名或联系方式。儿童参加排名或分享前应先征得家长或监护人同意。
+
+## 退出及删除
+
+排名资料会保留至删除。请在“设置”中选择“删除排名资料”，停止同步并联网删除排行榜数据库中的资料和测验记录。若删除失败请重试。本机练习记录仍会保留，重新加入时可能再次同步。仅卸载应用不会删除网上记录，安全密钥也可能保留。如无法访问或需处理儿童资料，请联系我们。
+
+## iOS 上的 Google 广告
+
+允许后，应用会请求 Google AdMob 非个性化横幅广告，并偶尔在练习结束后显示全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
+
+在设置中关闭“允许 Google 广告”即可停止新广告请求，仍可照常练习。关闭不会清除已处理的数据。有关保留期限和管理方式，请参阅 https://policies.google.com/privacy 和 https://policies.google.com/technologies/partner-sites 。
+
+## 语音、分享及支持
+
+系统语音引擎可能按其政策联网处理朗读文本。下载可选的普通话语音包时，Hugging Face 及其文件托管商会收到 IP 地址等网络信息。下载后模型在本机朗读，可在离线普通话语音设置中移除。
+
+主动分享时，系统分享面板中的图片可能包含笔迹、答案和成绩。设备上可能留有临时副本。接收者及所选应用管理各自的副本。分享前请询问家长并移除个人信息。
+
+如需查阅、更正、删除资料、撤回同意或举报不当昵称或广告，请发邮件至 yeoufuh@gmail.com，注明 TingXie 并仅提供处理所需的信息。请勿发送儿童真实姓名或凭证。邮件仅用于处理请求，按跟进事项或法律要求所需的期限保留。各服务商有自己的保留政策。
+
+## 学习免责声明
+
+评分和笔画提示可能有误。排名仅反映参与者的成绩，学校由用户自行选择。结果不属于正式评估。听写独立于新加坡教育部和各学校。学校名录来自 data.gov.sg 的教育部公开数据，按新加坡开放数据许可使用。
