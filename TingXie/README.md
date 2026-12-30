@@ -22,9 +22,9 @@ Ranking records are kept until deleted. Choose Settings → Delete ranking profi
 
 ## Google ads on iOS
 
-By default, TingXie requests non-personalized Google banners and occasional full-screen ads after practice, with child treatment and a G content rating. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
+TingXie requests non-personalized Google banner ads only on Library home, Results and Settings, with child treatment and a G content rating. A full-screen ad may appear when Results opens after the fifth completed practice list and every three completed lists after that (8, 11, 14…). Earlier opt-outs still disable full-screen ads. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
 
-Ads can appear without permission to track across apps and websites. If you turned ads off in a previous version, this version resumes Google banner requests but keeps full-screen ads off. Google explains retention and controls at https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites.
+Ads can appear without permission to track across apps and websites. These screens request banners even if you turned ads off in an earlier version. Google explains retention and controls at https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites.
 
 ## Speech, exports and support
 
@@ -64,9 +64,9 @@ Scores and stroke hints are estimates and can be wrong. Rankings reflect partici
 
 ## iOS 上的 Google 广告
 
-应用默认请求 Google 非个性化横幅广告，并偶尔在练习结束后显示全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
+应用仅在书库首页、成绩和设置页面请求 Google 非个性化横幅广告。完成第 5 次整组练习后，以及此后每完成 3 次（第 8、11、14 次等），进入成绩页面时可能会显示全屏广告。旧版本中关闭过广告的用户仍不会看到全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
 
-即使未允许跨应用和网站跟踪，也可能显示广告。如果您在旧版本中关闭了广告，本版本会恢复请求 Google 横幅广告，全屏广告仍保持关闭。有关保留期限和管理方式，请参阅 https://policies.google.com/privacy 和 https://policies.google.com/technologies/partner-sites 。
+即使未允许跨应用和网站跟踪，也可能显示广告。如果您在旧版本中关闭了广告，本版本仍会在书库首页、成绩和设置页面请求 Google 横幅广告。有关保留期限和管理方式，请参阅 https://policies.google.com/privacy 和 https://policies.google.com/technologies/partner-sites 。
 
 ## 语音、分享及支持
 
