@@ -6,8 +6,9 @@ Choose your app to see what information it uses and how to get help. Each policy
 | --- | --- | --- |
 | BUS LAI LIAO | [Privacy policy](#bus-lai-liao-privacy-policy) | [Support](SUPPORT.md#bus-lai-liao) |
 | JamLah | [Privacy policy](JamLah/README.md) | [Support](JamLah/SUPPORT.md) |
+| TingXie 听写 | [Privacy policy](TingXie/README.md) | [Support](TingXie/SUPPORT.md) |
 
-For questions about either app, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com) and include the app name.
+For questions about any app, email [yeoufuh@gmail.com](mailto:yeoufuh@gmail.com) and include the app name.
 
 ---
 
