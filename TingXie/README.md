@@ -10,19 +10,19 @@ TingXie checks pen strokes locally. Strokes stay in memory during practice and r
 
 ## Optional ranking
 
-In offline builds even your nickname and school stay local. Where online ranking is available, joining sends your nickname, selected school, a persistent random installation credential and eligible past and future library test summaries over HTTPS. Each summary contains a random attempt ID, word count and score. Failed submissions may be retried. We never upload handwriting, answers or custom lists for ranking.
+When ranking is offline, your nickname and school stay on your device. If you join online ranking, we receive your nickname, chosen school, a persistent random identifier for your app and summaries of eligible past and future library tests. Each summary includes a random test ID, word count and score. The app may retry failed submissions. We never upload handwriting, answers or custom lists for ranking.
 
-We use the credential’s hash to group results and prevent duplicates. Firebase App Check and Apple App Attest or Google Play Integrity process technical identifiers and integrity signals to prevent abuse. Network services see your IP address.
+We use these identifiers to group your results and avoid counting a test twice. To prevent abuse, security providers may process app and device identifiers and information about whether the app or device has been modified. Network providers can see your IP address.
 
 Other players can see your nickname, place, points, total words and best score. Anyone can choose a school and infer membership from its board. Results are pseudonymous, not anonymous. Use a made-up nickname without contact details. Children should ask a parent or guardian before joining or sharing.
 
 ## Leaving and deletion
 
-Ranking records are kept until deleted. Choose Settings → Delete ranking profile to stop syncing and remove the profile and attempts from the ranking database when connected. Retry if deletion fails. Local practice history stays and may sync again if you rejoin. Uninstalling alone does not delete online records. A secure key may survive uninstall. Contact us if you lose access or need help with a child’s data.
+Ranking records are kept until deleted. Choose Settings → Delete ranking profile to stop syncing and delete your online profile and submitted test records when connected. Retry if deletion fails. Local practice history stays and may sync again if you rejoin. Uninstalling alone does not delete online records. Your ranking identifier may remain on your device after you uninstall the app. Contact us if you lose access or need help with a child’s data.
 
 ## Google ads on iOS
 
-If you allow ads, TingXie requests non-personalized Google AdMob banners and occasional full-screen ads after practice, with child treatment and a G content rating. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
+If you allow ads, TingXie requests non-personalized Google banners and occasional full-screen ads after practice, with child treatment and a G content rating. Google may process IP-derived approximate location, device identifiers, ad views, interactions, crash reports, performance and other diagnostics for advertising, measurement, analytics and fraud prevention. We do not provide your school, nickname, scores or writing to Google for ads.
 
 Turn off Allow Google ads in Settings to stop new ad requests. Practice remains available. This does not erase information already processed. Google explains retention and controls at https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites.
 
@@ -52,19 +52,19 @@ Scores and stroke hints are estimates and can be wrong. Rankings reflect partici
 
 ## 自愿参加排名
 
-离线版本的昵称和学校也只保存在本机。若版本支持网上排名，加入后会通过 HTTPS 发送昵称、所选学校、持续使用的随机安装凭证，以及过去和今后符合条件的书库测验摘要。每份摘要仅含随机测验编号、练习词数和分数。发送失败后可能重试。排名不会上传笔迹、答案或自定义词表。
+离线版本的昵称和学校也只保存在本机。若版本支持网上排名，加入后会发送昵称、所选学校、持续使用的随机应用标识符，以及过去和今后符合条件的书库测验摘要。每份摘要仅含随机测验编号、练习词数和分数。发送失败后可能重试。排名不会上传笔迹、答案或自定义词表。
 
-我们用凭证的哈希值归集成绩并防止重复计分。Firebase App Check 与 Apple App Attest 或 Google Play Integrity 会处理技术标识符和完整性信号以防滥用。网络服务可看到你的 IP 地址。
+我们使用这些标识符汇总成绩，避免重复计分。为防止滥用，安全服务商可能会处理应用和设备标识符，以及应用或设备是否被修改的信息。网络服务商可看到你的 IP 地址。
 
 其他玩家可看到昵称、名次、积分、总词数和最高分。任何人都可选择学校，并从校内榜推测所属学校。使用昵称并非完全匿名。请勿填写真实姓名或联系方式。儿童参加排名或分享前应先征得家长或监护人同意。
 
 ## 退出及删除
 
-排名资料会保留至删除。请在“设置”中选择“删除排名资料”，停止同步并联网删除排行榜数据库中的资料和测验记录。若删除失败请重试。本机练习记录仍会保留，重新加入时可能再次同步。仅卸载应用不会删除网上记录，安全密钥也可能保留。如无法访问或需处理儿童资料，请联系我们。
+排名资料会保留至删除。请在“设置”中选择“删除排名资料”，停止同步并联网删除网上排名资料和已提交的测验记录。若删除失败请重试。本机练习记录仍会保留，重新加入时可能再次同步。仅卸载应用不会删除网上记录，排名标识符也可能保留在设备上。如无法访问或需处理儿童资料，请联系我们。
 
 ## iOS 上的 Google 广告
 
-允许后，应用会请求 Google AdMob 非个性化横幅广告，并偶尔在练习结束后显示全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
+允许后，应用会请求 Google 非个性化横幅广告，并偶尔在练习结束后显示全屏广告。请求采用儿童适用设置和 G 级内容限制。Google 可能处理由 IP 地址推算的大致位置、设备标识符、广告浏览、互动、崩溃、性能及其他诊断数据，用于广告、衡量效果、分析和防欺诈。我们不会向 Google 提供学校、昵称、成绩或笔迹用于广告。
 
 在设置中关闭“允许 Google 广告”即可停止新广告请求，仍可照常练习。关闭不会清除已处理的数据。有关保留期限和管理方式，请参阅 https://policies.google.com/privacy 和 https://policies.google.com/technologies/partner-sites 。
 
